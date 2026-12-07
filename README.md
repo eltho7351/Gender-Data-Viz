@@ -30,7 +30,17 @@ Kjærsti Thorsteinsen (project leader): kjarsti.thorsteinsen@uit.no
 Data Protection Officer (SIKT): personverntjenester@sikt.no
 
 ## Note on Data Source and Generalizability 
-This dataset was collected via strictly convenience sampling. Each data point represents a real person, but the group of people represented in this dataset DOES NOT constitute a representative sample, of any population, in any way. This data is a starting place for imagination. It may lead to similar designs that do capture population characteristics in a more controlled way. But, as it currently stands, this data should NOT be used for ANY kind of generalization. 
+This dataset was collected via strictly convenience sampling. 
+
+Each data point does represent a real person's response, so this is very much "real" human data! 
+
+But the group of people represented in this dataset DOES NOT constitute a representative sample, of any population, in any way. 
+
+This data is a starting place for imagination. 
+
+It may lead to similar designs that do capture population characteristics in a more controlled way. 
+
+But, as it currently stands, this data should NOT be used for ANY kind of generalization. 
 
 ## Contributing
 
