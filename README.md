@@ -11,6 +11,7 @@ What happens when we ask people to describe their own gender in a wider variety 
 This is an early step -- the goal is imagination.
 
 I hope you might explore alongside me. Welcome!
+
 ## Authorship
 The author of this project is Elijah Thornburg (me). 
 
@@ -27,13 +28,15 @@ Elijah Thornburg (primary author): eltho7351@uit.no
 Kjærsti Thorsteinsen (project leader): kjarsti.thorsteinsen@uit.no
 
 Data Protection Officer (SIKT): personverntjenester@sikt.no
+
+## Note on Data Source and Generalizability 
+This dataset was collected via strictly convenience sampling. Each data point represents a real person, but the group of people represented in this dataset DOES NOT constitute a representative sample, of any population, in any way. This data is a starting place for imagination. It may lead to similar designs that do capture population characteristics in a more controlled way. But, as it currently stands, this data should NOT be used for ANY kind of generalization. 
+
 ## Contributing
 
 Your thoughts and additions to this project are very welcome!
 
 If you are interested in contributing, I invite you to email me at eltho7351@uit.no to discuss the dataset and what you wonder or envision. I am eager to meet others interested in this work. 
-
-
 
 ## Citation
 
