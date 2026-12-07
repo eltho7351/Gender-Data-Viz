@@ -6,7 +6,7 @@ The theory of gender in most modern human-focused fields (from cultural anthropo
 
 Here, I have attempted to break open some of the basic assumptions underpinning gender measurement -- for transgender, nonbinary, and cisgender people alike. 
 
-What happens when we ask people to describe their own gender in a wide variety of ways? Who is hiding within the small boxes we are so accustomed to checking? Where could our data be cleaner, richer, and truer to the delightfully complex and unique human beings whom we seek to represent? 
+What happens when we ask people to describe their own gender in a wider variety of ways? Who is hiding within the small boxes we are so accustomed to checking? Where could our data be cleaner, richer, and truer to the delightfully complex and unique human beings whom we seek to represent? 
 
 This is an early step -- the goal is imagination.
 
