@@ -51,9 +51,7 @@ This means that some of the richness of the original dataset has been sacrificed
 
 For example, participants were asked to select which global region(s) they called home from a list of 15 regions. The following regions were represented by at leasy one participant: Oceania / Pacific Islands; East Asia; West Asia / Middle East; Europe; East Africa; West & Central Africa; Southern Africa; Central America, Mexico, & Carribean Islands; and United States & Canada. The following regions were not represented by any participants: Southeast Asia; North Asia; Central Asia; South Asia; North Africa; South America. The dataset you see here has reduced these regions to: Europe; United States & Canada; At Least One Other Region (not mutually exclusive). This reduction was determined only in service of preventing the personal identifiability of participants selecting less common regions. There are a dramatically disproportionate number of participants from Europe and United States & Canada because I (the creator of this project) am a US national and a European resident, and this is a small-scale project for which recruiting primarily included my own personal networks. 
 
-I made other privacy protection choices including things such as: hiding participants' open comments (there were several legnthy comments that had identifiable "voice"); gender ideology (there were very few with more restrictive gender beliefs); and birth certificate sex markers (did not provide sufficient insight to warrant exposing such personal information). 
-
-I reiterate that this project does NOT represent any population -- it is for the sake of visualization imagination only. 
+I made other privacy protection choices including things such as: hiding participants' open comments (there were several legnthy comments that had identifiable "voice"); gender ideology (there were very few with more restrictive gender beliefs); and sex indicated on birth certificate (this did not provide sufficient insight to warrant exposing such personal information). 
 
 ## Contributing
 
@@ -64,6 +62,5 @@ If you are interested in contributing, I invite you to email me at eltho7351@uit
 ## Citation
 
 If you use or adapt this project, please cite it as follows:
-
 
 Thornburg, E. D. (2026). *Gender-Data-Viz* [Source code]. GitHub. https://github.com/eltho7351/Gender-Data-Viz
