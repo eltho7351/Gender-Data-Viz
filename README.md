@@ -43,9 +43,15 @@ It may lead to similar designs that do capture population characteristics in a m
 But, as it currently stands, this data should NOT be used for ANY kind of generalization. 
 
 ## Note on Privacy Protection  
-This dataset has been carefully reviewed for the risk of personal identification of any participant, and anonymized accordingly. This means that some of the richness of the original dataset is not present, in service of privacy protection. 
+This dataset has been carefully reviewed for the risk of personal identification of any participant, and anonymized accordingly and in alignment with Norwegian law and UiT The Arctic University of Norway IPS-REC Policy. 
+
+This means that some of the richness of the original dataset has been sacrificed in service of privacy protection. 
 
 For example, participants were asked to select which global region(s) they called home from a list of 15 regions. The following regions were represented by at leasy one participant: Oceania / Pacific Islands; East Asia; West Asia / Middle East; Europe; East Africa; West & Central Africa; Southern Africa; Central America, Mexico, & Carribean Islands; and United States & Canada. The following regions were not represented by any participants: Southeast Asia; North Asia; Central Asia; South Asia; North Africa; South America. The dataset you see here has reduced these regions to: Europe; United States & Canada; At Least One Other Region (not mutually exclusive). This reduction was determined only in service of preventing the personal identifiability of participants selecting less common regions. There are a dramatically disproportionate number of participants from Europe and United States & Canada because I (the creator of this project) am a US national and a European resident, and this is a small-scale project for which recruiting primarily included my own personal networks. 
+
+I made other privacy protection choices including things such as: hiding participants' open comments (there were several legnthy comments that had identifiable "voice"); gender ideology (there were very few with more restrictive gender beliefs); and birth certificate sex markers (did not provide sufficient insight to warrant exposing such personal information). 
+
+I reiterate that this project does NOT represent any population -- it is for the sake of visualization imagination only. 
 
 ## Contributing
 
