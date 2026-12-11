@@ -32,7 +32,7 @@ Data Protection Officer (SIKT): personverntjenester@sikt.no
 ## Data Source and Generalizability 
 This dataset was collected via strictly convenience sampling. 
 
-It only includes responses that I subjectively deemed both complete and sensical.  
+It only includes responses that I subjectively deemed both sufficently complete and sensical.  
 
 Each data point DOES represent a real person's response, so this is very much "real" human data! 
 
