@@ -30,7 +30,9 @@ Kjærsti Thorsteinsen (project leader): kjarsti.thorsteinsen@uit.no
 Data Protection Officer (SIKT): personverntjenester@sikt.no
 
 ## Note on Data Source and Generalizability 
-This dataset was collected via strictly convenience sampling. It only includes responses that were complete and (by my own subjective review) sensical. 
+This dataset was collected via strictly convenience sampling. 
+
+It only includes responses that I subjectively deemed both complete and sensical.  
 
 Each data point DOES represent a real person's response, so this is very much "real" human data! 
 
