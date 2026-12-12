@@ -66,7 +66,7 @@ If you are interested in contributing, I invite you to email me at eltho7351@uit
 
 Exclusively human effort: idea and construct generation, imagination, theorizing, hypothesizing, writing survey questions, recruitment of participants, privacy review and anonymization of data, drafting what figures should look like (with pen and paper). 
 
-Extensive support from generative AI: figuring out how to make the ideas come to life with code. Identifying appropriate libraries. Helping me learn what many kinds of code mean. Guiding me on how to manually adjust each piece of the code to suit my specific wishes. 
+Extensive support from generative AI: Figuring out how to make the ideas come to life with code. Identifying appropriate libraries. Helping me learn what many kinds of code mean. Guiding me on how to manually adjust each piece of the code to suit my specific wishes. 
 
 ## Citation
 
