@@ -45,7 +45,7 @@ It may lead to similar designs that do capture population characteristics in a m
 But, as it currently stands, this data should NOT be used for ANY kind of generalization. 
 
 ## Privacy Protection  
-This dataset has been carefully reviewed for the risk of personal identification of any participant, and anonymized accordingly and in alignment with Norwegian law and UiT The Arctic University of Norway IPS-REC Policy. 
+This dataset has been carefully reviewed for the risk of personal identification of any participant, and anonymized accordingly and in alignment with approvals from SIKT and UiT The Arctic University of Norway IPS-REC. 
 
 This means that some of the richness of the original dataset has been sacrificed in service of privacy protection. 
 
